@@ -24,6 +24,30 @@
           "value": "这一分类确定在哪些模数下，按大小计数核心图的极大独立集会得到弱单峰的系数列。"
         }
       },
+      "review": {
+        "boundary_cases": "The nonzero ring convention excludes modulus one. A prime power has an empty core and constant polynomial one. Modulus six has two adjacent occupied degrees, and degrees past the polynomial are included as zeros.",
+        "correspondence": {
+          "conclusion": "For every modulus in the domain the dense coefficient sequence is weakly unimodal if and only if the modulus is a prime power with positive exponent or is six.",
+          "correspondence": "The prime divisor finset represents maximal ideals, its proper nonempty subsets represent types, and the filtered powerset counts their maximal intersecting families at each degree. The natural peak index and adjacent inequalities express the weak unimodality convention.",
+          "definitions": "The core is the induced graph on the elements outside the units and radical. The independent domination generating function counts sets by size. The Lean encoding counts maximal intersecting families of nonempty proper prime subsets at each total weight.",
+          "hypotheses": "Every modulus is an integer of at least two. For multiple prime factors the finite weighted type formula applies. The single-prime case follows from the core definition for a local ring.",
+          "reviewer": "site-review-B92J2rFeb6uDwuDzirlvhOV-6ctgIRg4bOsZjhcChdo",
+          "scope": "This proposition covers all admissible moduli for the independent domination polynomial and its unimodality. Independence and domination polynomials, log concavity and zeros are separate parts of the source question.",
+          "source_statement": "Problem Seven dot Three asks to study unimodality, log concavity and zeros of the polynomials of the modular core using Theorem Five dot Five. This target takes the unimodality question for the independent domination generating function."
+        },
+        "dependencies": "The paper supplies the core definition, the type representation, the class weight formula and the generating function formula. The Lean target imports Mathlib and encodes the count and the classification using natural numbers and finite sets.",
+        "domains": "Moduli, degrees, peak indices and exponents are natural numbers with the stated lower bounds on moduli and exponents. Families and prime subsets are finite.",
+        "evidence": {
+          "audit_sha256": "8c885fc721afdf9ae02d1f5f6b1ec04b8520a30b7fc57714bf1e0c92d652a7c5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c5d0f9367894a3d59a56be120f0d068246cf1123a921894a5c30ee20d9c037e8"
+        },
+        "nonvacuity": "Admissible moduli include two, six and thirty. The maximal families yield positive coefficients in each example, and modulus thirty has gaps among its occupied degrees.",
+        "preparer": "site-publication-6f92588e319c0ebe8959c93a1550075933c19341",
+        "reviewer": "site-review-B92J2rFeb6uDwuDzirlvhOV-6ctgIRg4bOsZjhcChdo",
+        "source_sha256": "b1449d676f49c29d37cdab37c2f938137a9ed0baa2d5906c02a24f5ec2a1dc0e",
+        "target_digest": "c7499d71f0399c8c973e7b262885d3abf095ee5f1c4f5fd28709c7a24ff1ee92"
+      },
       "source": {
         "authors": [
           "Elham Mehdi-Nezhad"
@@ -34,7 +58,7 @@
         "revision": "6f92588e319c0ebe8959c93a1550075933c19341",
         "sha256": "b1449d676f49c29d37cdab37c2f938137a9ed0baa2d5906c02a24f5ec2a1dc0e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c7499d71f0399c8c973e7b262885d3abf095ee5f1c4f5fd28709c7a24ff1ee92"
     }
   }
