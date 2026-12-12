@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-035434-6D5A-ClassifyUnimodalIndependentDominationForModularRingCores",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 2$, determine whether the independent domination polynomial $D_i(\\mathcal G(\\mathbb Z/n\\mathbb Z);x)$ of the comaximal core is unimodal. Prove or disprove the characterization that it is unimodal exactly when $n=6$ or $n=p^e$ for some prime $p$ and integer $e\\ge 1$.\n\nFor coefficients $a_d=[x^d]D_i(\\mathcal G(\\mathbb Z/n\\mathbb Z);x)$, unimodality means that some index $m\\ge 0$ satisfies\n$$\na_d\\le a_{d+1}\\quad(0\\le d<m),\\qquad a_d\\ge a_{d+1}\\quad(d\\ge m).\n$$\nEvery degree contributes to the coefficient sequence, including degrees with zero coefficient.",
+          "title": "Unimodality of independent domination polynomials of modular comaximal cores",
+          "value": "The classification determines exactly when maximal independent sets of the core give a coefficient sequence with a single weak peak."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，判定共极大核心图的独立支配多项式 $D_i(\\mathcal G(\\mathbb Z/n\\mathbb Z);x)$ 是否单峰。证明或否证如下命题。该多项式单峰，当且仅当 $n=6$ 或 $n=p^e$，其中 $p$ 是素数且 $e\\ge 1$ 为整数。\n\n记系数为 $a_d=[x^d]D_i(\\mathcal G(\\mathbb Z/n\\mathbb Z);x)$。单峰指存在下标 $m\\ge 0$，使得\n$$\na_d\\le a_{d+1}\\quad(0\\le d<m),\\qquad a_d\\ge a_{d+1}\\quad(d\\ge m).\n$$\n系数列包含每个次数的系数，包括零系数。",
+          "title": "整数模环共极大核心图的独立支配多项式单峰性",
+          "value": "这一分类确定在哪些模数下，按大小计数核心图的极大独立集会得到弱单峰的系数列。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Elham Mehdi-Nezhad"
+        ],
+        "locator": "Problem Seven dot Three, the independent domination polynomial and its unimodality.",
+        "path": "README.md",
+        "prior_credit": "Elham Mehdi-Nezhad gives the coefficient formula in Theorem Five dot Five and the core type weights for modulus thirty in Example Five dot Seven.",
+        "revision": "6f92588e319c0ebe8959c93a1550075933c19341",
+        "sha256": "b1449d676f49c29d37cdab37c2f938137a9ed0baa2d5906c02a24f5ec2a1dc0e"
+      },
+      "state": "preparing",
+      "target_digest": "c7499d71f0399c8c973e7b262885d3abf095ee5f1c4f5fd28709c7a24ff1ee92"
+    }
+  }
 }
